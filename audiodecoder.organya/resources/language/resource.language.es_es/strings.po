@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: KODI Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2024-03-28 12:10+0000\n"
-"Last-Translator: roliverosc <roliverosc@hotmail.com>\n"
+"PO-Revision-Date: 2026-12-20 10:38+0000\n"
+"Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-audio-decodersencoders/audiodecoder-organya/es_es/>\n"
 "Language: es_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Organya Audio Decoder"
@@ -23,7 +23,7 @@ msgstr "Decodificador de Audio Organya"
 
 msgctxt "Addon Description"
 msgid "Organya is a music format used in \"Cave Story\", created by the Japanese programmer \"Pixel\". As well as being used in the original game, there is a large and active Cave Story fan community which creates music in this format, both for standalone to play and for use in mods for the game.[CR][CR]This addon allows playing of .ORG files for this format."
-msgstr "Organya es un formato musical usado en \"Cave Story\", creado por el programador japonés \"Pixel\". Al haber sido usado en el juego original, hay una gran comunidad fan muy activa de Cave Story que crea música en este formato, tanto para reproducirla simplemente como para usarla como modificación del juego.[CR][CR]Este complemento permite reproducir archivos .ORG de este formato."
+msgstr "Organya es un formato musical usado en \"Cave Story\", creado por el programador japonés \"Pixel\". Al haber sido usado en el juego original, hay una gran comunidad fan muy activa de Cave Story que crea música en este formato, tanto para reproducirla simplemente como para usarla como modificación del juego.[CR][CR]Este Addon permite reproducir archivos .ORG de este formato."
 
 # [Consistency] Make terms, settings names, brands and other minutiae, consistent throughout file.
 # [Capitalization] Avoid capitalizing every second word. See http://grammarist.com/capitalization/
